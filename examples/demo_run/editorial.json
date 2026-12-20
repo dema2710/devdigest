@@ -1,0 +1,19 @@
+{
+  "title": "FastAPI vs Django: Choosing the Right Python Framework for Modern Backend Development",
+  "editorial_notes": [
+    "Added an em dash in the opening sentence to sharpen the contrast and improve rhythm.",
+    "Tightened the transition into the decision framework.",
+    "Renamed the conclusion heading to make the conditional takeaway explicit and added a short signpost ('In short').",
+    "Preserved every factual claim, hedge and inline citation from the fact-checked draft; no new claims or sources were introduced."
+  ],
+  "changes_summary": "Light copy-editing for rhythm and structure in the introduction, transition and conclusion. All sixteen verified claims, hedged caveats and citation markers [1]–[6] were preserved verbatim.",
+  "quality_assessment": {
+    "clarity": 9,
+    "structure": 9,
+    "readability": 9,
+    "audience_fit": 9,
+    "citation_integrity": 10,
+    "overall": "excellent",
+    "summary": "Balanced, evidence-grounded comparison with clear conditional guidance and careful separation of vendor claims, documentation and benchmark methodology."
+  }
+}

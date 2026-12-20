@@ -1,0 +1,31 @@
+{
+  "research_questions": [
+    {
+      "id": "Q1",
+      "question": "How do FastAPI and Django differ in their design goals and built-in capabilities?",
+      "rationale": "The frameworks solve different parts of the backend problem; capabilities determine fit."
+    },
+    {
+      "id": "Q2",
+      "question": "How does asynchronous support actually differ between FastAPI and Django?",
+      "rationale": "Async is a central selling point for FastAPI and a common source of outdated claims about Django."
+    },
+    {
+      "id": "Q3",
+      "question": "What does the available performance and benchmark evidence show, and how far can it be generalized?",
+      "rationale": "Performance claims are frequent but often overstate narrow or vendor-supplied evidence."
+    },
+    {
+      "id": "Q4",
+      "question": "Under what project conditions is each framework the better choice?",
+      "rationale": "The useful answer is conditional guidance, not a universal winner."
+    }
+  ],
+  "search_queries": [
+    "FastAPI vs Django modern API development comparison",
+    "FastAPI vs Django performance benchmark evidence",
+    "FastAPI official documentation features async",
+    "Django documentation ORM admin authentication async support",
+    "FastAPI vs Django criticism limitations practitioner experience"
+  ]
+}

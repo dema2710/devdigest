@@ -1,0 +1,38 @@
+# OPTIONAL container workflow. Local Windows execution (see README) does NOT require Docker.
+# Usage:  docker compose up --build
+# Put DEEPSEEK_API_KEY in .env (or your shell environment) before starting.
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://api.deepseek.com}
+      LLM_MODEL: ${LLM_MODEL:-deepseek-chat}
+      LLM_TEMPERATURE: ${LLM_TEMPERATURE:-0.3}
+      MAX_REVISIONS: ${MAX_REVISIONS:-3}
+      MAX_HUMAN_REVISIONS: ${MAX_HUMAN_REVISIONS:-3}
+      CORS_ORIGINS: http://localhost:5173,http://127.0.0.1:5173
+      TRACES_DIR: /app/traces
+      # Optional LangSmith mirroring
+      LANGCHAIN_API_KEY: ${LANGCHAIN_API_KEY:-}
+      LANGCHAIN_TRACING_V2: ${LANGCHAIN_TRACING_V2:-false}
+      LANGCHAIN_PROJECT: ${LANGCHAIN_PROJECT:-devdigest}
+    volumes:
+      - ./backend/data:/app/data
+      - ./traces:/app/traces
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+  frontend:
+    build: ./frontend
+    ports:
+      - "5173:5173"
+    environment:
+      VITE_API_PROXY_TARGET: http://backend:8000
+    depends_on:
+      backend:
+        condition: service_healthy

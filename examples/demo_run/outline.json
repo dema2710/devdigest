@@ -1,0 +1,224 @@
+{
+  "title": "FastAPI vs Django: Choosing the Right Python Framework for Modern Backend Development",
+  "thesis": "FastAPI is the stronger default for API-first services that benefit from typed async ergonomics and automatic documentation, while Django remains the stronger choice when an integrated, full-featured application stack and built-in async capabilities at scale reduce total engineering effort; performance should be validated on the team's own workload.",
+  "introduction": {
+    "hook": "The FastAPI-versus-Django debate is usually framed as a race, but the two frameworks were built to solve different problems.",
+    "thesis": "The right choice depends on whether the project primarily needs an API-first async toolkit or a full-featured application framework — and on evidence about performance that is more limited than headline claims suggest.",
+    "key_points": [
+      "The frameworks have different design philosophies",
+      "Django's async support is real and deployment-dependent",
+      "Benchmark evidence in the corpus does not establish a universal speed winner",
+      "The answer should be conditional"
+    ],
+    "target_words": 190
+  },
+  "sections": [
+    {
+      "title": "Two Frameworks, Two Design Philosophies",
+      "purpose": "Establish what each framework is designed to do and which capabilities it bundles, grounding the rest of the argument.",
+      "subsections": [
+        {
+          "title": "FastAPI: API-first by design",
+          "key_points": [
+            "Built for API development on Starlette and Pydantic",
+            "Standard Python type hints, validation and serialization",
+            "OpenAPI/JSON Schema-based interactive docs (Swagger UI, ReDoc)"
+          ],
+          "source_refs": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "title": "Django: a full-featured application framework",
+          "key_points": [
+            "Released in 2005, originally for news websites",
+            "Integrated ORM, auto-generated admin, complete authentication, templating, built-in security protections",
+            "Model and view layers with clear structure as apps grow"
+          ],
+          "source_refs": [
+            3,
+            5
+          ]
+        }
+      ],
+      "key_arguments": [
+        "FastAPI optimizes for API services; Django optimizes for complete applications.",
+        "Django's built-ins reduce integration work for content-heavy products; FastAPI requires assembling those pieces for full applications."
+      ],
+      "claims": [
+        "FastAPI is a modern, high-performance Python web framework for building APIs based on standard Python type hints [1].",
+        "FastAPI was launched in 2018 and built specifically for API development, using Starlette and Pydantic [5].",
+        "Django is a full-featured framework released in 2005 that bundles an ORM, admin interface, authentication, templating and built-in security protections [5].",
+        "FastAPI is primarily an API framework rather than a complete web application framework with server-rendered templates [5]."
+      ],
+      "supporting_source_refs": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "target_words": 330
+    },
+    {
+      "title": "Asynchronous Support: Both Have It, Not in the Same Way",
+      "purpose": "Correct outdated assumptions about Django and explain deployment-dependent nuances of async support.",
+      "subsections": [
+        {
+          "title": "FastAPI's async-native foundation",
+          "key_points": [
+            "Built on Starlette for async request handling",
+            "Native async/await support"
+          ],
+          "source_refs": [
+            2,
+            5
+          ]
+        },
+        {
+          "title": "Django's async support and its conditions",
+          "key_points": [
+            "Async views supported; fully async request stack under ASGI",
+            "Async APIs across ORM, cache, authentication, sessions and signals",
+            "WSGI works with adaptation cost; full stack requires async middleware end-to-end",
+            "Bundled middleware supports sync and async; third-party middleware may not"
+          ],
+          "source_refs": [
+            4
+          ]
+        }
+      ],
+      "key_arguments": [
+        "Django is not synchronous-only; it offers substantial async support.",
+        "Whether Django's async support delivers full benefits depends on ASGI deployment and async middleware."
+      ],
+      "claims": [
+        "FastAPI is built on Starlette for asynchronous request handling and Pydantic for validation and serialization [5].",
+        "Django supports asynchronous views and an entirely async-enabled request stack under ASGI [4].",
+        "Many parts of Django provide asynchronous APIs, including the ORM, cache framework, authentication, sessions and signals [4].",
+        "Django async views still work under WSGI, but with a small per-request adaptation cost and without efficient long-running requests [4].",
+        "A fully asynchronous request stack requires async middleware end-to-end; bundled middleware supports both sync and async, but third-party middleware may not [4]."
+      ],
+      "supporting_source_refs": [
+        4,
+        5
+      ],
+      "target_words": 290
+    },
+    {
+      "title": "What the Performance Evidence Can — and Cannot — Tell You",
+      "purpose": "Evaluate performance claims critically, separating vendor statements from reproducible methodology and actual results.",
+      "subsections": [
+        {
+          "title": "Vendor claims are not independent benchmarks",
+          "key_points": [
+            "FastAPI homepage claims performance on par with NodeJS and Go",
+            "Productivity percentages are internal-team estimates"
+          ],
+          "source_refs": [
+            1
+          ]
+        },
+        {
+          "title": "A reproducible benchmark — with a missing result in the excerpt",
+          "key_points": [
+            "Compares async FastAPI, Django WSGI and Django ASGI",
+            "Equalized 1 vCPU / 2 GB per service; identical I/O-intensive endpoints and workload",
+            "README documents methodology; retrieved excerpt does not report numeric outcomes"
+          ],
+          "source_refs": [
+            6
+          ]
+        }
+      ],
+      "key_arguments": [
+        "The corpus does not establish a general performance winner.",
+        "Benchmark methodology matters, and results must be inspected and reproduced on representative workloads."
+      ],
+      "claims": [
+        "FastAPI's documentation describes it as very high performance, on par with NodeJS and Go, while its productivity figures are internal-team estimates [1].",
+        "A reproducible benchmark repository compares FastAPI, Django WSGI and Django ASGI under the same I/O-intensive workload with equalized hardware (1 vCPU, 2 GB per service) and identical endpoints [6].",
+        "The retrieved benchmark README documents methodology but does not state numeric results, so its outcomes cannot be verified from the excerpt alone [6]."
+      ],
+      "supporting_source_refs": [
+        1,
+        4,
+        6
+      ],
+      "target_words": 300
+    },
+    {
+      "title": "A Decision Framework: Match the Framework to the Project",
+      "purpose": "Translate the evidence into conditional guidance for four realistic project situations.",
+      "subsections": [
+        {
+          "title": "Choose FastAPI when the product is API-first",
+          "key_points": [
+            "Typed async services, automatic Swagger UI/ReDoc, less boilerplate for simple APIs"
+          ],
+          "source_refs": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "title": "Choose Django when the integrated stack is an asset",
+          "key_points": [
+            "ORM, admin, authentication, templating, security protections",
+            "Structure valuable as applications grow",
+            "Async support available with ASGI and async middleware"
+          ],
+          "source_refs": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "title": "When performance is decisive",
+          "key_points": [
+            "Measure a representative workload",
+            "Check benchmark result files and deployment (ASGI vs WSGI)"
+          ],
+          "source_refs": [
+            4,
+            6
+          ]
+        }
+      ],
+      "key_arguments": [
+        "Framework choice should follow workload, ecosystem needs and deployment constraints.",
+        "Neither framework is universally superior."
+      ],
+      "claims": [
+        "FastAPI is a natural default for API-first services because it was designed for API development, supports async/await natively and provides automatic interactive documentation [1, 2, 5].",
+        "Django fits content-heavy applications needing an ORM, admin interface, authentication and templates, with clear structure as complexity grows [3, 5].",
+        "For long-running async requests, Django's full async request stack requires ASGI and async middleware end-to-end [4].",
+        "Throughput-sensitive teams should inspect benchmark results and measure representative workloads rather than relying on vendor claims [1, 6]."
+      ],
+      "supporting_source_refs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "target_words": 300
+    }
+  ],
+  "conclusion": {
+    "summary": "Return to the conditional answer: FastAPI for API-first async services, Django for integrated, content-heavy applications, and workload-specific measurement for performance decisions.",
+    "key_takeaways": [
+      "There is no universal winner; the right choice follows the project's shape.",
+      "Django's async support is substantial but deployment-dependent.",
+      "Benchmark claims should be verified against actual results and your own workload."
+    ],
+    "target_words": 160
+  },
+  "target_audience": "Software developers",
+  "technical_complexity": "intermediate",
+  "total_target_words": 1570
+}

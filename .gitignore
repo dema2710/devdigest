@@ -1,0 +1,44 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Backend runtime data (SQLite DB + LangGraph checkpoints; regenerate with seed_demo.py)
+backend/data/*
+!backend/data/.gitkeep
+
+# Local run traces (the curated example trace is committed)
+traces/runs/
+traces/*.tmp
+!traces/example_run.jsonl
+!traces/example_run_approved.jsonl
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.local
+*.tsbuildinfo
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+playwright-report/
+test-results/

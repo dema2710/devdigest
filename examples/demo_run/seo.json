@@ -1,0 +1,22 @@
+{
+  "seo_title": "FastAPI vs Django: Which Python Framework Fits Your Backend?",
+  "meta_description": "A research-backed FastAPI vs Django comparison covering built-in features, async support, benchmark caveats, and how to choose for your backend.",
+  "primary_keyword": "FastAPI vs Django",
+  "secondary_keywords": [
+    "FastAPI vs Django performance",
+    "Django async support",
+    "Python API framework",
+    "Django ORM admin authentication",
+    "FastAPI OpenAPI documentation"
+  ],
+  "slug": "fastapi-vs-django-python-backend-framework",
+  "tags": [
+    "FastAPI",
+    "Django",
+    "Python",
+    "Backend Development",
+    "REST APIs",
+    "Web Frameworks"
+  ],
+  "excerpt": "FastAPI is the stronger default for API-first async services, while Django shines for full-featured applications. Here is what the documentation and benchmark evidence actually support — and where performance claims outrun the data."
+}

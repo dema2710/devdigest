@@ -1,0 +1,18 @@
+{
+  "run_id": "2be6a7a9-cc75-4f46-820a-cd2dbc571593",
+  "topic": "Is FastAPI better than Django for building modern APIs?",
+  "article_title": "FastAPI vs Django: Choosing the Right Python Framework for Modern Backend Development",
+  "status": "awaiting_approval",
+  "is_demo": true,
+  "execution_mode": "fixture_demo",
+  "notice": "Fixture-backed demonstration run — not a live DeepSeek execution. See run_bundle.json.",
+  "word_count": 1513,
+  "revision_count": 1,
+  "fact_check_status": "verified",
+  "fact_check_approved": true,
+  "source_count": 6,
+  "trace_file": "traces/example_run.jsonl",
+  "trace_spans": 20,
+  "example_article": "examples/fastapi_vs_django.md",
+  "seeded_at": "2026-12-19T11:28:43.068335+00:00"
+}

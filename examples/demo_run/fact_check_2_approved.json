@@ -1,0 +1,249 @@
+{
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "FastAPI was launched in 2018 and built specifically for API development.",
+      "section": "Introduction",
+      "cited_source_refs": [
+        5
+      ],
+      "supporting_source_refs": [
+        5
+      ],
+      "status": "VERIFIED",
+      "explanation": "Source [5] states FastAPI was launched in 2018 and built specifically for API development.",
+      "issue_type": "none",
+      "suggested_fix": ""
+    },
+    {
+      "id": "C2",
+      "claim": "Django was released in 2005, originally for news websites, and has become the foundation for major platforms like Instagram and Pinterest.",
+      "section": "Introduction",
+      "cited_source_refs": [
+        5
+      ],
+      "supporting_source_refs": [
+        5
+      ],
+      "status": "VERIFIED",
+      "explanation": "Source [5] states Django was released in 2005, originally built for news websites, and became the foundation for major platforms like Instagram and Pinterest.",
+      "issue_type": "none",
+      "suggested_fix": ""
+    },
+    {
+      "id": "C3",
+      "claim": "FastAPI is a modern, high-performance Python web framework for building APIs based on standard Python type hints.",
+      "section": "FastAPI: API-first by design",
+      "cited_source_refs": [
+        1
+      ],
+      "supporting_source_refs": [
+        1
+      ],
+      "status": "VERIFIED",
+      "explanation": "Directly stated in FastAPI's official documentation [1].",
+      "issue_type": "none",
+      "suggested_fix": ""
+    },
+    {
+      "id": "C4",
+      "claim": "FastAPI is built on Starlette for asynchronous request handling and Pydantic for automatic validation and data serialization.",
+      "section": "FastAPI: API-first by design",
+      "cited_source_refs": [
+        5
+      ],
+      "supporting_source_refs": [
+        5
+      ],
+      "status": "VERIFIED",
+      "explanation": "Source [5] states FastAPI is built on Starlette for asynchronous request handling and Pydantic for automatic validation and data serialization.",
+      "issue_type": "none",
+      "suggested_fix": ""
+    },
+    {
+      "id": "C5",
+      "claim": "FastAPI's features rest on standard Python type declarations rather than a new syntax.",
+      "section": "FastAPI: API-first by design",
+      "cited_source_refs": [
+        2
+      ],
+      "supporting_source_refs": [
+        2
+      ],
+      "status": "VERIFIED",
+      "explanation": "FastAPI's Features docs [2] state it is based on standard Python type declarations via Pydantic, with no new syntax to learn.",
+      "issue_type": "none",
+      "suggested_fix": ""
+    },
+    {
+      "id": "C6",
+      "claim": "FastAPI is based on OpenAPI and JSON Schema and generates interactive API documentation and exploration interfaces, including Swagger UI and ReDoc by default.",
+      "section": "FastAPI: API-first by design",
+      "cited_source_refs": [
+        1,
+        2
+      ],
+      "supporting_source_refs": [
+        1,
+        2
+      ],
+      "status": "VERIFIED",
+      "explanation": "Source [1] states FastAPI is based on OpenAPI and JSON Schema; source [2] describes automatic interactive API documentation with Swagger UI and ReDoc included by default.",
+      "issue_type": "none",
+      "suggested_fix": ""
+    },
+    {
+      "id": "C7",
+      "claim": "Django is a full-featured Python web framework that ships with an integrated ORM, an auto-generated admin interface, a complete authentication system, a templating engine, and built-in security protections.",
+      "section": "Django: a full-featured application framework",
+      "cited_source_refs": [
+        5
+      ],
+      "supporting_source_refs": [
+        5
+      ],
+      "status": "VERIFIED",
+      "explanation": "Source [5] lists all of these bundled components for Django.",
+      "issue_type": "none",
+      "suggested_fix": ""
+    },
+    {
+      "id": "C8",
+      "claim": "Django's documentation describes a model layer that provides an abstraction for structuring and manipulating application data, and a view layer that encapsulates request-processing logic and responses.",
+      "section": "Django: a full-featured application framework",
+      "cited_source_refs": [
+        3
+      ],
+      "supporting_source_refs": [
+        3
+      ],
+      "status": "VERIFIED",
+      "explanation": "Django's official documentation [3] describes both the model layer and the role of views.",
+      "issue_type": "none",
+      "suggested_fix": ""
+    },
+    {
+      "id": "C9",
+      "claim": "Better Stack's comparison says FastAPI's approach requires significantly less boilerplate and configuration for simple applications, while Django's structure becomes more valuable as applications grow more complex.",
+      "section": "Django: a full-featured application framework",
+      "cited_source_refs": [
+        5
+      ],
+      "supporting_source_refs": [
+        5
+      ],
+      "status": "VERIFIED",
+      "explanation": "The draft explicitly attributes this assessment to Better Stack's comparison, and [5] states exactly that trade-off.",
+      "issue_type": "none",
+      "suggested_fix": ""
+    },
+    {
+      "id": "C10",
+      "claim": "Django supports asynchronous views and an entirely async-enabled request stack when running under ASGI.",
+      "section": "Asynchronous Support: Both Have It, Not in the Same Way",
+      "cited_source_refs": [
+        4
+      ],
+      "supporting_source_refs": [
+        4
+      ],
+      "status": "VERIFIED",
+      "explanation": "Directly stated in Django's official asynchronous support documentation [4].",
+      "issue_type": "none",
+      "suggested_fix": ""
+    },
+    {
+      "id": "C11",
+      "claim": "Many parts of Django provide asynchronous APIs, including the ORM, the cache framework, authentication, sessions, and signals.",
+      "section": "Asynchronous Support: Both Have It, Not in the Same Way",
+      "cited_source_refs": [
+        4
+      ],
+      "supporting_source_refs": [
+        4
+      ],
+      "status": "VERIFIED",
+      "explanation": "Directly stated in Django's asynchronous support documentation [4].",
+      "issue_type": "none",
+      "suggested_fix": ""
+    },
+    {
+      "id": "C12",
+      "claim": "Django async views still work under WSGI, but with a small per-request adaptation cost and without efficient long-running requests; a fully asynchronous request stack requires async middleware end-to-end.",
+      "section": "Asynchronous Support: Both Have It, Not in the Same Way",
+      "cited_source_refs": [
+        4
+      ],
+      "supporting_source_refs": [
+        4
+      ],
+      "status": "VERIFIED",
+      "explanation": "Both conditions are stated explicitly in [4]: the WSGI adaptation cost/limitation and the async middleware requirement.",
+      "issue_type": "none",
+      "suggested_fix": ""
+    },
+    {
+      "id": "C13",
+      "claim": "Django's bundled middleware supports both sync and async, while third-party middleware may not.",
+      "section": "Asynchronous Support: Both Have It, Not in the Same Way",
+      "cited_source_refs": [
+        4
+      ],
+      "supporting_source_refs": [
+        4
+      ],
+      "status": "VERIFIED",
+      "explanation": "Directly stated in Django's asynchronous support documentation [4].",
+      "issue_type": "none",
+      "suggested_fix": ""
+    },
+    {
+      "id": "C14",
+      "claim": "FastAPI's official documentation describes it as very high performance, on par with NodeJS and Go, and footnotes its productivity figures as estimates from tests by an internal development team.",
+      "section": "What the Performance Evidence Can — and Cannot — Tell You",
+      "cited_source_refs": [
+        1
+      ],
+      "supporting_source_refs": [
+        1
+      ],
+      "status": "VERIFIED",
+      "explanation": "Source [1] contains the performance statement and the footnote describing internal-team estimates; the draft attributes the claim to the documentation and explicitly characterizes it as not an independent benchmark.",
+      "issue_type": "none",
+      "suggested_fix": ""
+    },
+    {
+      "id": "C15",
+      "claim": "A reproducible benchmark repository compares async FastAPI, sync Django WSGI and async Django ASGI under the same I/O-intensive workload with equalized resources: 1 vCPU and 2 GB RAM per service, identical endpoints and work per request, and eight database I/O operations (create 10, update 5, delete 5) in a single transaction.",
+      "section": "What the Performance Evidence Can — and Cannot — Tell You",
+      "cited_source_refs": [
+        6
+      ],
+      "supporting_source_refs": [
+        6
+      ],
+      "status": "VERIFIED",
+      "explanation": "All details are stated in the benchmark repository README [6].",
+      "issue_type": "none",
+      "suggested_fix": ""
+    },
+    {
+      "id": "C16",
+      "claim": "The retrieved README excerpt documents setup and parity controls without reporting numeric outcomes, so readers should inspect the generated result files directly.",
+      "section": "What the Performance Evidence Can — and Cannot — Tell You",
+      "cited_source_refs": [
+        6
+      ],
+      "supporting_source_refs": [
+        6
+      ],
+      "status": "VERIFIED",
+      "explanation": "The retrieved excerpt of [6] ends with methodology, troubleshooting and license details; no numeric benchmark results appear in it. The draft describes this evidence limitation accurately rather than asserting a result.",
+      "issue_type": "none",
+      "suggested_fix": ""
+    }
+  ],
+  "citation_issues": [],
+  "revision_instructions": [],
+  "summary": "All sixteen checked claims are supported by the cited corpus sources. The revised draft fixes both earlier factual errors, adds the missing citation for Django's history, removes the unsupported absolute performance claim, and correctly characterizes the benchmark evidence as methodology without numeric results in the retrieved excerpt."
+}
